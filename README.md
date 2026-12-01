@@ -10,9 +10,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MoisesSGJ&label=Visitas&color=0e75b6&style=flat" alt="visitas" />
-  <a href="https://github.com/MoisesSGJ?tab=followers">
-    <img src="https://img.shields.io/github/followers/MoisesSGJ?label=Seguidores&style=flat&logo=github&color=2c5364" alt="seguidores" />
-  </a>
+  <a href="https://github.com/MoisesSGJ?tab=followers"><img src="https://img.shields.io/github/followers/MoisesSGJ?label=Seguidores&style=flat&logo=github&color=2c5364" alt="seguidores" /></a>
 </p>
 
 ---
@@ -21,57 +19,34 @@
 
 - 🌱 Desenvolvedor Fullstack
 - 📱 Desenvolvendo apps mobile com React Native
-- 💬 Email: [gomesmoises119@gmail.com](mailto:gomesmoises119@gmail.com)
+- 💬 E-mail: [gomesmoises119@gmail.com](mailto:gomesmoises119@gmail.com)
 
-<p align="left">
-  <a href="mailto:gomesmoises119@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/MoisesSGJ">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<p align="left"><a href="mailto:gomesmoises119@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a> <a href="https://github.com/MoisesSGJ"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a></p>
 
 ---
 
 ### 🛠 Linguagens e ferramentas
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="javascript" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="45" alt="typescript" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="react native" />
-  <img width="14" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" height="45" alt="c#" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="python" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="git" />
-  <img width="14" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Sql_data_base_with_logo.svg" height="45" alt="sql" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="html5" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css3" />
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="48" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="48" alt="React Native" /><br /><sub>React Native</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="48" alt="C#" /><br /><sub>C#</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" /><br /><sub>Python</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="48" alt="Git" /><br /><sub>Git</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" height="48" alt="SQL" /><br /><sub>SQL</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="48" alt="HTML5" /><br /><sub>HTML5</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="48" alt="CSS3" /><br /><sub>CSS3</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="48" alt="Node.js" /><br /><sub>Node.js</sub></td>
+  </tr>
+</table>
 
 ---
 
 ### 📊 Minhas estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MoisesSGJ&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoisesSGJ&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MoisesSGJ&theme=tokyonight&hide_border=true" alt="streak" />
@@ -79,14 +54,10 @@
 
 ---
 
-### 📈 Gráfico de commits
+### 📈 Atividade de commits
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MoisesSGJ&theme=tokyo-night&hide_border=true&area=true&custom_title=Atividade%20de%20Commits" alt="gráfico de commits" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MoisesSGJ&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="troféus" />
+  <img src="https://ghchart.rshah.org/36BCF7/MoisesSGJ" alt="Gráfico de contribuições de MoisesSGJ" width="95%" />
 </p>
 
 ---
